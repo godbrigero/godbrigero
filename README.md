@@ -4,9 +4,9 @@ I build robots and the software that helps them see, move, and talk to each othe
 
 - Intern at [ORBES.space](https://orbes.space/)
 - CS + Physics @ University of Maryland, College Park
+- YC Startup School Alum
 - Robotics research @ [UMD RAAS Lab](https://raaslab.org/)
 - Mentor @ [FRC 449](https://robot.mbhs.edu/) · Alum @ [PWRUP (FRC 4765)](https://github.com/PinewoodRobotics)
-- YC Startup School Alum
 
 ## Research
 
