@@ -42,15 +42,7 @@ Prototype output on a Gazebo frame.
 
 ### Research
 
-<table>
-  <tr>
-    <td align="center" valign="middle"><strong>arXiv</strong></td>
-    <td>
-      <a href="https://arxiv.org/abs/2612.10458v1"><strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a><br>
-      <sub>Robotics preprint · December 2026</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://arxiv.org/abs/2612.10458v1"><kbd>arXiv&nbsp;↗</kbd>&ensp;<strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a>
 
 ### More projects
 
