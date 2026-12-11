@@ -40,11 +40,17 @@ Prototype output on a Gazebo frame.
 
 </details>
 
-### [Onshape Native](https://github.com/godbrigero/onshape-native)
+### Research
 
-An MCP server and browser extension that let Codex or Claude work with sketches, features, and assemblies in Onshape.
-
-<a href="https://github.com/godbrigero/onshape-native"><img src="assets/onshape-native.png" width="780" alt="An AI tool call passes through a local MCP server and browser extension to the Onshape editor."></a>
+<table>
+  <tr>
+    <td align="center" valign="middle"><strong>arXiv</strong></td>
+    <td>
+      <a href="https://arxiv.org/abs/2612.10458v1"><strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a><br>
+      <sub>Robotics preprint · December 2026</sub>
+    </td>
+  </tr>
+</table>
 
 ### More projects
 
