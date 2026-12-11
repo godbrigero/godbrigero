@@ -13,7 +13,7 @@ I build robots and the software that helps them see, move, and talk to each othe
 
 I designed the airframe in Onshape, wrote the flight and localization software, and built a Gazebo sim for testing mapping runs before flying indoors.
 
-<a href="https://hexacopter-showcase-xbkv.vercel.app/"><img src="assets/hexacopter-flight.gif" width="560" alt="My hexacopter flies toward the camera, followed by a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></a>
+<a href="https://hexacopter-showcase-xbkv.vercel.app/"><img src="assets/hexacopter-cartographer.gif" width="560" alt="My hexacopter flies toward the camera, followed by a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></a>
 
 [Full flight demo](https://hexacopter-showcase-xbkv.vercel.app/) · [3D Cartographer simulation](https://github.com/godbrigero/cartographer-rust#demo)
 
