@@ -1,42 +1,25 @@
 # Denis Koterov
 
-> Student at **University of Maryland -- College Park** (College Park, MD), graduating **May 2030**.  
+I build robotics software for perception, autonomy, and distributed systems.
 
----
+**University of Maryland, College Park · May 2030**  
+I led software for [FRC Team 4765 PWRUP](https://github.com/PinewoodRobotics).
 
-## Projects
+## [Cartographer in Rust](https://github.com/godbrigero/cartographer-rust)
 
-### Robotics & competition
+I ported Google Cartographer to pure Rust for 2D and 3D LiDAR SLAM. It supports scan matching and loop closure, reads existing Cartographer maps and configurations, and includes Rust versions of all 338 upstream C++ test cases.
 
-| Project                                                                          | Summary                                                                                                         |
-| :------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- |
-| [**B.L.I.T.Z**](https://github.com/PinewoodRobotics/B.L.I.T.Z)                   | Raspberry Pi swarm backend; decentralized, load-aware deploy tooling (full stack mostly local).                 |
-| [**2026 Rebuilt**](https://github.com/PinewoodRobotics/2026Rebuilt)              | Competition robot: AprilTags, global pose (custom EKF, GTSAM planned), Pi load on deploy — ties into B.L.I.T.Z. |
-| [**command-robot-base**](https://github.com/PinewoodRobotics/command-robot-base) | Open FRC template: B.L.I.T.Z stack on top of WPILib command pattern.                                            |
-| [**Viz3**](https://github.com/godbrigero/viz3)                                   | Game-style 3D view of pub/sub traffic on the Pi network.                                                        |
+<a href="https://github.com/godbrigero/cartographer-rust#demo"><img src="https://raw.githubusercontent.com/godbrigero/cartographer-rust/master/docs/media/map_2d.gif" width="560" alt="A simulated robot builds a 2D occupancy map of an office as it moves"></a>
 
-### Messaging, SLAM & sensors
+[Watch the 2D and 3D demos](https://github.com/godbrigero/cartographer-rust#demo) · [Install from crates.io](https://crates.io/crates/cartographer-slam)
 
-| Project                                                                                                                                                               | Summary                                                                        |
-| :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------- |
-| [**autobahn**](https://github.com/godbrigero/autobahn) · [**autobahn_client**](https://github.com/godbrigero/autobahn_client)                                         | Decentralized pub/sub, client-side RPC — Rust server + multi-language clients. |
-| [**GooglePotato**](https://github.com/godbrigero/GooglePotato)                                                                                                        | Java bridge to Google Cartographer for 2D/3D lidar SLAM.                       |
-| [**Unilidar-SDK-Rust**](https://github.com/godbrigero/Unilidar-SDK-Rust) · [**unitree_lidar_sdk_for_java**](https://github.com/godbrigero/unitree_lidar_sdk_for_java) | Rust/Java ports of vendor lidar SDKs.                                          |
-| [**CudaTags**](https://github.com/PinewoodRobotics/CudaTags)                                                                                                          | GPU AprilTags on Jetson-class hardware.                                        |
+## Selected projects
 
-### Libraries & tooling
+- **[Onshape Native](https://github.com/godbrigero/onshape-native)** — A local MCP server and browser extension that let tools like Codex and Claude inspect and edit Onshape sketches, features, and assemblies.
+- **[B.L.I.T.Z](https://github.com/PinewoodRobotics/B.L.I.T.Z)** — Deployment and process supervision for a fleet of Raspberry Pi robot coprocessors. See the [2026 PWRUP competition robot](https://github.com/PinewoodRobotics/2026Rebuilt) for the FRC stack in use.
+- **[TagNet](https://github.com/godbrigero/TagNet)** — A small neural network that predicts where AprilTags are likely to appear, so a traditional detector can search those regions.
+- **[YAM Dual Arm Controller](https://github.com/godbrigero/YamDualArmController)** — A hackathon team project that uses SO-101 leader arms to control two YAM robot arms and turns recorded demonstrations into LeRobot datasets for policy training. [Docs](https://godbrigero.github.io/YamDualArmController/)
+- **[Autobahn](https://github.com/godbrigero/autobahn)** — A distributed Rust pub/sub broker with peer discovery over mDNS and a [client SDK](https://github.com/godbrigero/autobahn_client) with RPC support.
+- **[editstack](https://github.com/godbrigero/editstack)** — A toolkit for editing neural network weights directly and evaluating each variant against fixed test suites.
 
-| Project                                                                    | Summary                                                      |
-| :------------------------------------------------------------------------- | :----------------------------------------------------------- |
-| [**napoleon**](https://github.com/godbrigero/napoleon)                     | Rust path planning (`RRT*`, `A*`) with Java bindings.        |
-| [**Pathfinder3D**](https://github.com/godbrigero/Pathfinder3D)             | Drop-in Java pathfinding (2D/3D grids); no hand-rolled `A*`. |
-| [**no-incode-comments**](https://github.com/godbrigero/no-incode-comments) | Rust proc macro — docs in external Markdown, not inline.     |
-
-### Web & team
-
-| Project                                                                                                                     | Summary                                                                   |
-| :-------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------ |
-| [**pwrup-website**](https://github.com/godbrigero/pwrup-website) · [**PWRUPCore**](https://github.com/godbrigero/PWRUPCore) | Team site (pinewood.one) and shared Java/Protobuf robot utilities.        |
-| [**Campify**](https://github.com/godbrigero/Campify)                                                                        | School counseling app: programs, auth, AI filtering, camp chat (Next.js). |
-
-**Open source:** past contributor on [**groq-api-rs**](https://github.com/godbrigero/groq-api-rs) (Rust client for Groq’s API).
+I also built an [interactive UMD course prerequisite planner](https://course-dependency-graph.vercel.app/) ([source](https://github.com/godbrigero/CourseDependencyGraph)).
