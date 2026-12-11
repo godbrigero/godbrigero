@@ -1,25 +1,44 @@
 # Denis Koterov
 
-I build robotics software for perception, autonomy, and distributed systems.
+I build robots and the software that helps them see, move, and talk to each other. Usually in Rust or Python.
 
-**University of Maryland, College Park · May 2030**  
-I led software for [FRC Team 4765 PWRUP](https://github.com/PinewoodRobotics).
+- Currently working at [ORBES.space](https://orbes.space/)
+- CS + physics @ University of Maryland, College Park · May 2030
+- Robotics research @ [UMD RAAS Lab](https://raaslab.org/)
+- Mentor @ [FRC 449](https://robot.mbhs.edu/) · Alum @ [PWRUP (FRC 4765)](https://github.com/PinewoodRobotics)
 
-## [Cartographer in Rust](https://github.com/godbrigero/cartographer-rust)
+## Things I’ve built
 
-I ported Google Cartographer to pure Rust for 2D and 3D LiDAR SLAM. It supports scan matching and loop closure, reads existing Cartographer maps and configurations, and includes Rust versions of all 338 upstream C++ test cases.
+### Custom hexacopter
 
-<a href="https://github.com/godbrigero/cartographer-rust#demo"><img src="https://raw.githubusercontent.com/godbrigero/cartographer-rust/master/docs/media/map_2d.gif" width="560" alt="A simulated robot builds a 2D occupancy map of an office as it moves"></a>
+I designed the airframe in Onshape, wrote the flight and localization software, and built a Gazebo sim for testing mapping runs before flying indoors.
 
-[Watch the 2D and 3D demos](https://github.com/godbrigero/cartographer-rust#demo) · [Install from crates.io](https://crates.io/crates/cartographer-slam)
+<img src="assets/hexacopter.webp" width="780" alt="Three views of my hexacopter: an indoor flight test, the Onshape airframe, and a simulated Gazebo mapping run.">
 
-## Selected projects
+### [Cartographer in Rust](https://github.com/godbrigero/cartographer-rust)
 
-- **[Onshape Native](https://github.com/godbrigero/onshape-native)** — A local MCP server and browser extension that let tools like Codex and Claude inspect and edit Onshape sketches, features, and assemblies.
-- **[B.L.I.T.Z](https://github.com/PinewoodRobotics/B.L.I.T.Z)** — Deployment and process supervision for a fleet of Raspberry Pi robot coprocessors. See the [2026 PWRUP competition robot](https://github.com/PinewoodRobotics/2026Rebuilt) for the FRC stack in use.
-- **[TagNet](https://github.com/godbrigero/TagNet)** — A small neural network that predicts where AprilTags are likely to appear, so a traditional detector can search those regions.
-- **[YAM Dual Arm Controller](https://github.com/godbrigero/YamDualArmController)** — A hackathon team project that uses SO-101 leader arms to control two YAM robot arms and turns recorded demonstrations into LeRobot datasets for policy training. [Docs](https://godbrigero.github.io/YamDualArmController/)
-- **[Autobahn](https://github.com/godbrigero/autobahn)** — A distributed Rust pub/sub broker with peer discovery over mDNS and a [client SDK](https://github.com/godbrigero/autobahn_client) with RPC support.
-- **[editstack](https://github.com/godbrigero/editstack)** — A toolkit for editing neural network weights directly and evaluating each variant against fixed test suites.
+I ported Google Cartographer to pure Rust for 2D and 3D LiDAR SLAM. It reads existing Cartographer maps and configs and includes Rust versions of all 338 upstream C++ test cases.
 
-I also built an [interactive UMD course prerequisite planner](https://course-dependency-graph.vercel.app/) ([source](https://github.com/godbrigero/CourseDependencyGraph)).
+<a href="https://github.com/godbrigero/cartographer-rust#demo"><img src="https://raw.githubusercontent.com/godbrigero/cartographer-rust/master/docs/media/map_2d.gif" width="560" alt="A simulated robot builds a 2D occupancy map of an office as it moves."></a>
+
+[2D and 3D demos](https://github.com/godbrigero/cartographer-rust#demo) · [crates.io](https://crates.io/crates/cartographer-slam)
+
+### [TagNet](https://github.com/godbrigero/TagNet)
+
+A tiny neural net that suggests where to look for AprilTags. In my prototype, the detector could skip empty frames or search just the suggested crops.
+
+<a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-latency.png" width="780" alt="TagNet prototype latency fell from 20.78 to 4.53 milliseconds with a tag in frame and from 17.19 to 1.66 milliseconds on an empty frame."></a>
+
+### [Onshape Native](https://github.com/godbrigero/onshape-native)
+
+An MCP server and browser extension that let Codex or Claude work with sketches, features, and assemblies in Onshape.
+
+<a href="https://github.com/godbrigero/onshape-native"><img src="assets/onshape-native.png" width="780" alt="An AI tool call passes through a local MCP server and browser extension to the Onshape editor."></a>
+
+### More projects
+
+- [B.L.I.T.Z](https://github.com/PinewoodRobotics/B.L.I.T.Z) deploys and supervises software across Raspberry Pi coprocessors on our [2026 FRC robot](https://github.com/PinewoodRobotics/2026Rebuilt).
+- [YAM Dual Arm Controller](https://github.com/godbrigero/YamDualArmController) is a hackathon project for driving two robot arms with SO-101 leaders and recording demonstrations for LeRobot.
+- [Autobahn](https://github.com/godbrigero/autobahn) is a Rust pub/sub broker with automatic peer discovery and a [client SDK with RPC support](https://github.com/godbrigero/autobahn_client).
+- [editstack](https://github.com/godbrigero/editstack) helps me edit neural network weights by hand and compare the results on fixed test suites.
+- [UMD Course Planner](https://course-dependency-graph.vercel.app/) is an interactive map of course prerequisites. [Source](https://github.com/godbrigero/CourseDependencyGraph)
