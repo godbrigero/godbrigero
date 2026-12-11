@@ -7,6 +7,12 @@ I build robots and the software that helps them see, move, and talk to each othe
 - Robotics research @ [UMD RAAS Lab](https://raaslab.org/)
 - Mentor @ [FRC 449](https://robot.mbhs.edu/) · Alum @ [PWRUP (FRC 4765)](https://github.com/PinewoodRobotics)
 
+## Research
+
+<blockquote>
+  <p><strong>arXiv ↗</strong>&emsp;<a href="https://arxiv.org/abs/2612.10458v1"><strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a></p>
+</blockquote>
+
 ## Projects
 
 ### Custom hexacopter
@@ -39,12 +45,6 @@ Prototype output on a Gazebo frame.
 <a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-latency.png" width="780" height="287" alt="TagNet prototype latency fell from 20.78 to 4.53 milliseconds with a tag in frame and from 17.19 to 1.66 milliseconds on an empty frame."></a>
 
 </details>
-
-### Research
-
-**Patch, Don’t Retrain**<br>
-Can LLM Agents Program the Weights of a Complex Robot Policy?<br>
-[Read on arXiv ↗](https://arxiv.org/abs/2612.10458v1)
 
 ### More projects
 
