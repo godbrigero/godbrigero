@@ -1,7 +1,6 @@
 # Denis Koterov
 
-> Student at **Pinewood School** (Los Altos Hills, CA), graduating **May 2026**.  
-> Software head / lead at [**FRC Team 4765 PWRUP**](https://github.com/PinewoodRobotics).
+> Student at **University of Maryland -- College Park** (College Park, MD), graduating **May 2030**.  
 
 ---
 
