@@ -13,7 +13,7 @@ I build robots and the software that helps them see, move, and talk to each othe
 
 I designed the airframe in Onshape, wrote the flight and localization software, and built a Gazebo sim for testing mapping runs before flying indoors.
 
-<a href="https://hexacopter-showcase-xbkv.vercel.app/"><img src="assets/hexacopter-project.gif" width="560" alt="Three shots dissolve into one another: indoor hexacopter flight, the rotating Onshape airframe, and a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></a>
+<a href="https://hexacopter-showcase-xbkv.vercel.app/"><picture><source type="image/webp" srcset="assets/hexacopter-project.webp"><img src="assets/hexacopter-project.gif" width="560" height="315" alt="Three shots dissolve into one another: indoor hexacopter flight, the rotating Onshape airframe, and a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></picture></a>
 
 [Full flight demo](https://hexacopter-showcase-xbkv.vercel.app/) · [3D Cartographer simulation](https://github.com/godbrigero/cartographer-rust#demo)
 
@@ -21,7 +21,7 @@ I designed the airframe in Onshape, wrote the flight and localization software, 
 
 I ported Google Cartographer to pure Rust for 2D and 3D LiDAR SLAM. It reads existing Cartographer maps and configs and includes Rust versions of all 338 upstream C++ test cases.
 
-<a href="https://github.com/godbrigero/cartographer-rust#demo"><img src="https://raw.githubusercontent.com/godbrigero/cartographer-rust/master/docs/media/map_2d.gif" width="560" alt="A simulated robot builds a 2D occupancy map of an office as it moves."></a>
+<a href="https://github.com/godbrigero/cartographer-rust#demo"><picture><source type="image/webp" srcset="assets/cartographer-map.webp"><img src="https://raw.githubusercontent.com/godbrigero/cartographer-rust/master/docs/media/map_2d.gif" width="560" height="315" alt="A simulated robot builds a 2D occupancy map of an office as it moves."></picture></a>
 
 [2D and 3D demos](https://github.com/godbrigero/cartographer-rust#demo) · [crates.io](https://crates.io/crates/cartographer-slam)
 
@@ -31,18 +31,20 @@ A tiny neural net that suggests where to look for AprilTags. In my prototype, th
 
 Prototype output on a Gazebo frame.
 
-<a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-heatmap-detections.png" width="780" alt="The same Gazebo frame in two views: a predicted heatmap highlights likely AprilTag centers, and the hybrid detector outlines five decoded tags in green."></a>
+<a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-heatmap-detections.png" width="780" height="202" alt="The same Gazebo frame in two views: a predicted heatmap highlights likely AprilTag centers, and the hybrid detector outlines five decoded tags in green."></a>
 
 <details>
 <summary>Prototype latency benchmark</summary>
 
-<a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-latency.png" width="780" alt="TagNet prototype latency fell from 20.78 to 4.53 milliseconds with a tag in frame and from 17.19 to 1.66 milliseconds on an empty frame."></a>
+<a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-latency.png" width="780" height="287" alt="TagNet prototype latency fell from 20.78 to 4.53 milliseconds with a tag in frame and from 17.19 to 1.66 milliseconds on an empty frame."></a>
 
 </details>
 
 ### Research
 
-<a href="https://arxiv.org/abs/2612.10458v1"><kbd>arXiv&nbsp;↗</kbd>&ensp;<strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a>
+**Patch, Don’t Retrain**<br>
+Can LLM Agents Program the Weights of a Complex Robot Policy?<br>
+[Read on arXiv ↗](https://arxiv.org/abs/2612.10458v1)
 
 ### More projects
 
