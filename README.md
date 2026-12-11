@@ -7,13 +7,13 @@ I build robots and the software that helps them see, move, and talk to each othe
 - Robotics research @ [UMD RAAS Lab](https://raaslab.org/)
 - Mentor @ [FRC 449](https://robot.mbhs.edu/) · Alum @ [PWRUP (FRC 4765)](https://github.com/PinewoodRobotics)
 
-## Things I’ve built
+## Projects
 
 ### Custom hexacopter
 
 I designed the airframe in Onshape, wrote the flight and localization software, and built a Gazebo sim for testing mapping runs before flying indoors.
 
-<a href="https://hexacopter-showcase-xbkv.vercel.app/"><img src="assets/hexacopter-3d-demo.gif" width="560" alt="My hexacopter flies toward the camera, followed by a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></a>
+<a href="https://hexacopter-showcase-xbkv.vercel.app/"><img src="assets/hexacopter-project.gif" width="560" alt="Three shots dissolve into one another: indoor hexacopter flight, the rotating Onshape airframe, and a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></a>
 
 [Full flight demo](https://hexacopter-showcase-xbkv.vercel.app/) · [3D Cartographer simulation](https://github.com/godbrigero/cartographer-rust#demo)
 
@@ -29,7 +29,16 @@ I ported Google Cartographer to pure Rust for 2D and 3D LiDAR SLAM. It reads exi
 
 A tiny neural net that suggests where to look for AprilTags. In my prototype, the detector could skip empty frames or search just the suggested crops.
 
+Prototype output on a Gazebo frame.
+
+<a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-heatmap-detections.png" width="780" alt="The same Gazebo frame in two views: a predicted heatmap highlights likely AprilTag centers, and the hybrid detector outlines five decoded tags in green."></a>
+
+<details>
+<summary>Prototype latency benchmark</summary>
+
 <a href="https://github.com/godbrigero/TagNet#readme"><img src="assets/tagnet-latency.png" width="780" alt="TagNet prototype latency fell from 20.78 to 4.53 milliseconds with a tag in frame and from 17.19 to 1.66 milliseconds on an empty frame."></a>
+
+</details>
 
 ### [Onshape Native](https://github.com/godbrigero/onshape-native)
 
