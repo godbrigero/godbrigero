@@ -19,7 +19,7 @@ I build robots and the software that helps them see, move, and talk to each othe
 
 I designed the airframe in Onshape, wrote the flight and localization software, and built a Gazebo sim for testing mapping runs before flying indoors.
 
-<a href="https://hexacopter-showcase-xbkv.vercel.app/"><picture><source type="image/webp" srcset="assets/hexacopter-project.webp"><img src="assets/hexacopter-project.gif" width="560" height="315" alt="Three shots dissolve into one another: indoor hexacopter flight, the rotating Onshape airframe, and a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></picture></a>
+<a href="https://hexacopter-showcase-xbkv.vercel.app/"><img src="assets/hexacopter-project.webp" width="560" height="315" alt="Three shots dissolve into one another: indoor hexacopter flight, the rotating Onshape airframe, and a separate simulated LiDAR run building a 3D map in my Rust port of Google Cartographer."></a>
 
 [Full flight demo](https://hexacopter-showcase-xbkv.vercel.app/) · [3D Cartographer simulation](https://github.com/godbrigero/cartographer-rust#demo)
 
@@ -27,7 +27,7 @@ I designed the airframe in Onshape, wrote the flight and localization software, 
 
 I ported Google Cartographer to pure Rust for 2D and 3D LiDAR SLAM. It reads existing Cartographer maps and configs and includes Rust versions of all 338 upstream C++ test cases.
 
-<a href="https://github.com/godbrigero/cartographer-rust#demo"><picture><source type="image/webp" srcset="assets/cartographer-map.webp"><img src="https://raw.githubusercontent.com/godbrigero/cartographer-rust/master/docs/media/map_2d.gif" width="560" height="315" alt="A simulated robot builds a 2D occupancy map of an office as it moves."></picture></a>
+<a href="https://github.com/godbrigero/cartographer-rust#demo"><img src="assets/cartographer-map.webp" width="560" height="315" alt="A simulated robot builds a 2D occupancy map of an office as it moves."></a>
 
 [2D and 3D demos](https://github.com/godbrigero/cartographer-rust#demo) · [crates.io](https://crates.io/crates/cartographer-slam)
 
