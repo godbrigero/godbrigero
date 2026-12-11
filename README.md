@@ -53,13 +53,3 @@
   <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/godbrigero/godbrigero/output/github-contribution-grid-snake.svg" />
 </picture>
 </div>
-
----
-
-## _Essential_ viewing
-
-<div align="center">
-
-[![Lenin Defending C++](https://img.youtube.com/vi/WPrSZvvt9Ow/0.jpg)](https://www.youtube.com/watch?v=WPrSZvvt9Ow)
-
-</div>
