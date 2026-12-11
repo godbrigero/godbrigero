@@ -41,15 +41,3 @@
 | [**Campify**](https://github.com/godbrigero/Campify)                                                                        | School counseling app: programs, auth, AI filtering, camp chat (Next.js). |
 
 **Open source:** past contributor on [**groq-api-rs**](https://github.com/godbrigero/groq-api-rs) (Rust client for Groq’s API).
-
----
-
-## Contribution graph
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/godbrigero/godbrigero/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/godbrigero/godbrigero/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/godbrigero/godbrigero/output/github-contribution-grid-snake.svg" />
-</picture>
-</div>
