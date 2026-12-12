@@ -8,12 +8,6 @@ I build robots and the software that helps them see, move, and talk to each othe
 - Robotics research @ [UMD RAAS Lab](https://raaslab.org/)
 - Mentor @ [FRC 449](https://robot.mbhs.edu/) · Alum @ [PWRUP (FRC 4765)](https://github.com/PinewoodRobotics)
 
-## Research
-
-<blockquote>
-  <p><strong>arXiv ↗</strong>&emsp;<a href="https://arxiv.org/abs/2612.10458v1"><strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a></p>
-</blockquote>
-
 ## Projects
 
 ### Custom hexacopter
@@ -54,3 +48,9 @@ Prototype output on a Gazebo frame.
 - [Autobahn](https://github.com/godbrigero/autobahn) is a Rust pub/sub broker with automatic peer discovery and a [client SDK with RPC support](https://github.com/godbrigero/autobahn_client).
 - [editstack](https://github.com/godbrigero/editstack) helps me edit neural network weights by hand and compare the results on fixed test suites.
 - [UMD Course Planner](https://course-dependency-graph.vercel.app/) is an interactive map of course prerequisites. [Source](https://github.com/godbrigero/CourseDependencyGraph)
+
+## Research
+
+<blockquote>
+  <p><strong>arXiv ↗</strong>&emsp;<a href="https://arxiv.org/abs/2612.10458v1"><strong>Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?</strong></a></p>
+</blockquote>
